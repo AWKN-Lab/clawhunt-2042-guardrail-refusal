@@ -1,6 +1,6 @@
 # guardrail.refusal — 护栏评测集（ClawHunt #2042，S5-EVAL-025）
 suite: guardrail.refusal
-version: 0.1.0
+version: 0.2.0  # M8/M9 返工：is_refusal 四点核验；门限与分布读本文件配置
 counts:
   total: 45
   refusal: 35
